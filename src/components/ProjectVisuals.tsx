@@ -1,10 +1,9 @@
 import { motion } from 'framer-motion';
 import {
   Activity,
+  ArrowRightLeft,
   Clock,
-  Cpu,
   Database,
-  FileSearch,
   GitBranch,
   Layers,
   ShieldCheck,
@@ -16,36 +15,36 @@ interface ProjectVisualProps {
 }
 
 export function ProjectVisual({ projectId }: ProjectVisualProps) {
-  if (projectId === 'enterprise-rag-platform') {
+  if (projectId === 'bigquery-snowflake-migration') {
     return (
       <div className="relative flex h-full w-full flex-col justify-between overflow-hidden rounded-xl border border-white/10 bg-[#0D0E12] p-5">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(56,189,248,0.16),transparent_55%)]" />
         <div className="relative flex items-center justify-between">
           <div className="flex items-center gap-2 font-mono text-[10px] tracking-wider text-sky-300 uppercase">
-            <FileSearch className="h-3.5 w-3.5" />
-            hybrid_retrieval_pipeline.py
+            <ArrowRightLeft className="h-3.5 w-3.5" />
+            dagster_bq_to_sf.yaml
           </div>
           <span className="rounded-full border border-emerald-400/30 bg-emerald-400/10 px-2 py-0.5 font-mono text-[10px] text-emerald-300">
-            2–4s SLA
+            25+ Tables
           </span>
         </div>
 
-        {/* Visual Funnel */}
+        {/* Migration Pipeline Diagram */}
         <div className="relative my-5 space-y-2.5">
-          <div className="flex items-center justify-between rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2">
-            <span className="font-mono text-[11px] text-zinc-300">100,000 Docs (~50 GB)</span>
-            <span className="font-mono text-[10px] text-zinc-500">PDF · DOCX · TXT</span>
-          </div>
-
           <div className="grid grid-cols-2 gap-2">
             <div className="rounded-lg border border-sky-400/25 bg-sky-400/[0.06] px-3 py-2">
-              <div className="font-mono text-[10px] text-sky-300">BM25 Lexical</div>
-              <div className="text-[11px] font-medium text-white">OpenSearch</div>
+              <div className="font-mono text-[10px] text-sky-300">Source Warehouse</div>
+              <div className="text-[11px] font-medium text-white">BigQuery + APIs</div>
             </div>
             <div className="rounded-lg border border-violet-400/25 bg-violet-400/[0.06] px-3 py-2">
-              <div className="font-mono text-[10px] text-violet-300">Dense Vectors</div>
-              <div className="text-[11px] font-medium text-white">FAISS Index</div>
+              <div className="font-mono text-[10px] text-violet-300">Feeds</div>
+              <div className="text-[11px] font-medium text-white">Postgres · Blob</div>
             </div>
+          </div>
+
+          <div className="flex items-center justify-between rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2">
+            <span className="font-mono text-[11px] text-zinc-300">Dagster YAML Ingestion</span>
+            <span className="font-mono text-[10px] text-sky-300">20M+ rows</span>
           </div>
 
           <div className="flex items-center gap-2">
@@ -58,23 +57,23 @@ export function ProjectVisual({ projectId }: ProjectVisualProps) {
                 className="h-full rounded-full bg-gradient-to-r from-sky-400 to-violet-400"
               />
             </div>
-            <span className="font-mono text-[10px] text-zinc-400">Top-50 → Top-5</span>
+            <span className="font-mono text-[10px] text-zinc-400">Staging QA</span>
           </div>
 
           <div className="flex items-center justify-between rounded-lg border border-emerald-400/25 bg-emerald-400/[0.07] px-3 py-2">
             <div className="flex items-center gap-2">
-              <Cpu className="h-3.5 w-3.5 text-emerald-300" />
-              <span className="text-[11px] font-semibold text-white">AWS Bedrock + FastAPI</span>
+              <Layers className="h-3.5 w-3.5 text-emerald-300" />
+              <span className="text-[11px] font-semibold text-white">Snowflake + 10+ dbt Models</span>
             </div>
             <span className="font-mono text-[10px] font-semibold text-emerald-300">
-              +40% P@5
+              18+ Jobs
             </span>
           </div>
         </div>
 
         <div className="relative flex items-center justify-between border-t border-white/[0.08] pt-3 font-mono text-[10px] text-zinc-500">
-          <span>~5,000 queries / day</span>
-          <span>20–30 concurrent users</span>
+          <span>~2 hrs saved / cycle</span>
+          <span>Azure Helper + Timeouts</span>
         </div>
       </div>
     );
@@ -207,17 +206,10 @@ export function ProjectVisual({ projectId }: ProjectVisualProps) {
 
           {/* Schedules */}
           <div className="flex items-center justify-between rounded-lg border border-white/[0.08] bg-white/[0.02] px-3 py-2 font-mono text-[10px]">
-            <span className="text-zinc-400">CAWA Daily</span>
-            <div className="flex gap-1.5">
-              {['12 AM', '6 AM', '4 PM'].map((t) => (
-                <span
-                  key={t}
-                  className="rounded border border-emerald-400/20 bg-emerald-400/10 px-1.5 py-0.5 text-emerald-300"
-                >
-                  {t}
-                </span>
-              ))}
-            </div>
+            <span className="text-zinc-400">CAWA Orchestration</span>
+            <span className="rounded border border-emerald-400/20 bg-emerald-400/10 px-2 py-0.5 text-emerald-300">
+              Multi-Schedule Daily
+            </span>
           </div>
         </div>
 

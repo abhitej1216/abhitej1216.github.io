@@ -150,8 +150,8 @@ export function SkillsBento() {
             </h2>
           </div>
           <p className="max-w-md text-sm leading-relaxed text-zinc-400">
-            Spanning retrieval-augmented GenAI systems, lakehouse modeling,
-            serverless AWS infrastructure, and production API delivery.
+            Spanning cloud migrations, dbt modeling, workflow orchestration,
+            AWS &amp; Azure infrastructure, and production data APIs.
           </p>
         </motion.div>
 

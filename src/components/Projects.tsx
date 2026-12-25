@@ -190,8 +190,8 @@ export function Projects() {
             </h2>
           </div>
           <p className="max-w-md text-sm leading-relaxed text-zinc-400">
-            Four enterprise platforms engineered across GenAI retrieval, automated
-            data archival, Snowflake ELT, and Databricks lakehouse analytics.
+            Four enterprise platforms engineered across cloud data migration,
+            automated archival, Snowflake ELT, and Databricks lakehouse analytics.
           </p>
         </motion.div>
 

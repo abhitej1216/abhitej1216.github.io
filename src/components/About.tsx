@@ -4,21 +4,21 @@ import { CERTIFICATIONS, PROFILE } from '../data/portfolio';
 
 const FOCUS_PILLARS = [
   {
-    icon: Cpu,
-    title: 'Production RAG Systems',
-    detail: 'Hybrid search (BM25 + vector), LangChain re-ranking & AWS Bedrock APIs.',
+    icon: Database,
+    title: 'Cloud Data Migration',
+    detail: 'BigQuery to Snowflake with Dagster, YAML-driven ingestion & staging QA.',
     accent: 'text-sky-300 border-sky-400/25 bg-sky-400/10',
   },
   {
-    icon: Database,
-    title: 'Snowflake & Databricks',
-    detail: 'Medallion architectures, SCD Type 1/2, PySpark & Delta Lake at multi-TB scale.',
+    icon: Cpu,
+    title: 'ELT & Data Modeling',
+    detail: 'Incremental dbt models, Medallion architectures, SCD Type 1/2 & PySpark.',
     accent: 'text-violet-300 border-violet-400/25 bg-violet-400/10',
   },
   {
     icon: Cloud,
-    title: 'AWS & Azure Platforms',
-    detail: 'Serverless Lambda, ECS, S3, ADF & automated orchestration with CI/CD.',
+    title: 'AWS & Azure Automation',
+    detail: 'Metadata-driven archival on ECS/S3, Key Vault, ADF & GitHub Actions CI/CD.',
     accent: 'text-emerald-300 border-emerald-400/25 bg-emerald-400/10',
   },
 ];
@@ -39,7 +39,7 @@ export function About() {
             About Me
           </p>
           <h2 className="mt-2 text-3xl font-bold text-white sm:text-4xl">
-            Bridging GenAI retrieval &amp; enterprise data engineering.
+            Scalable pipelines, reliable migrations, measurable impact.
           </h2>
         </motion.div>
 

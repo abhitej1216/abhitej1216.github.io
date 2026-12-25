@@ -75,9 +75,9 @@ export function ContactFooter() {
                 <span className="text-gradient-cyan">reliable at scale.</span>
               </h2>
               <p className="mt-4 max-w-md text-sm leading-relaxed text-zinc-400 sm:text-base">
-                Open to conversations around AI Data Engineering, enterprise RAG
-                architectures, Snowflake &amp; Databricks platforms, and cloud data
-                systems.
+                Open to conversations around Data Engineering, cloud migrations,
+                Snowflake &amp; Databricks platforms, dbt/Dagster orchestration,
+                and AWS/Azure data systems.
               </p>
 
               {/* Direct Copy Email Card */}

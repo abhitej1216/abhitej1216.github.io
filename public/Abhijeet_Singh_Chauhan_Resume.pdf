@@ -27,18 +27,18 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [443.59 724.00 526.30 735.00] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://github.com/abhitej1216) >> >>
 endobj
 10 0 obj
-<< /Type /Annot /Subtype /Link /Rect [515.98 130.90 570.00 141.90] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://drive.google.com/file/d/161cwaNUIVZ7yb3opaCc7lZnc5AoyHubx/view?usp=sharing) >> >>
+<< /Type /Annot /Subtype /Link /Rect [515.98 163.00 570.00 174.00] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://drive.google.com/file/d/161cwaNUIVZ7yb3opaCc7lZnc5AoyHubx/view?usp=sharing) >> >>
 endobj
 11 0 obj
-<< /Type /Annot /Subtype /Link /Rect [515.98 117.90 570.00 128.90] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://drive.google.com/file/d/1ciYFETmeiE4Dx1UBucs_sQSRDdUdpPo9/view) >> >>
+<< /Type /Annot /Subtype /Link /Rect [515.98 149.50 570.00 160.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://drive.google.com/file/d/1ciYFETmeiE4Dx1UBucs_sQSRDdUdpPo9/view) >> >>
 endobj
 12 0 obj
-<< /Length 10452 >>
+<< /Length 9460 >>
 stream
 0.05 0.05 0.07 rg
 BT /F2 18.00 Tf 1 0 0 1 180.67 754.00 Tm (ABHIJEET SINGH CHAUHAN) Tj ET
 0.18 0.24 0.34 rg
-BT /F2 9.50 Tf 1 0 0 1 148.70 739.00 Tm (AI Data Engineer | RAG & Hybrid Search | Snowflake, Databricks | AWS) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 131.36 739.00 Tm (Data Engineer | Snowflake, Databricks, dbt, Dagster | Python, SQL | AWS, Azure) Tj ET
 0.08 0.35 0.62 rg
 BT /F1 8.00 Tf 1 0 0 1 85.70 726.00 Tm (+91-9027018900) Tj ET
 0.08 0.35 0.62 RG 0.40 w 85.70 724.80 m 146.41 724.80 l S
@@ -61,167 +61,153 @@ BT /F1 8.00 Tf 1 0 0 1 443.59 726.00 Tm (github.com/abhitej1216) Tj ET
 BT /F2 9.50 Tf 1 0 0 1 42.00 708.00 Tm (SUMMARY) Tj ET
 0.18 0.24 0.34 RG 0.85 w 42.00 704.50 m 570.00 704.50 l S
 0.16 0.16 0.2 rg
-BT /F1 8.20 Tf 1 0 0 1 42.00 692.50 Tm (AI Data Engineer with experience building production RAG systems \(hybrid search, re-ranking\) and large-scale Snowflake and Databricks data) Tj ET
+BT /F1 8.25 Tf 1 0 0 1 42.00 692.00 Tm (Data Engineer with 2.5+ years of experience designing and delivering scalable ELT pipelines on Snowflake, Databricks, AWS, and Azure.) Tj ET
 0.16 0.16 0.2 rg
-BT /F1 8.20 Tf 1 0 0 1 42.00 681.90 Tm (platforms on AWS and Azure. Databricks certified.) Tj ET
+BT /F1 8.25 Tf 1 0 0 1 42.00 681.00 Tm (Skilled in cloud data migration, data modeling, and workflow orchestration, with a record of improving performance and reliability in data) Tj ET
+0.16 0.16 0.2 rg
+BT /F1 8.25 Tf 1 0 0 1 42.00 670.00 Tm (pipelines.) Tj ET
 0.07 0.09 0.14 rg
-BT /F2 9.50 Tf 1 0 0 1 42.00 663.30 Tm (SKILLS) Tj ET
-0.18 0.24 0.34 RG 0.85 w 42.00 659.80 m 570.00 659.80 l S
+BT /F2 9.50 Tf 1 0 0 1 42.00 649.00 Tm (SKILLS) Tj ET
+0.18 0.24 0.34 RG 0.85 w 42.00 645.50 m 570.00 645.50 l S
 0.08 0.08 0.11 rg
-BT /F2 8.20 Tf 1 0 0 1 42.00 647.80 Tm (Languages:) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 42.00 633.00 Tm (Languages:) Tj ET
 0.18 0.18 0.22 rg
-BT /F1 8.20 Tf 1 0 0 1 126.00 647.80 Tm (Python, SQL, PySpark) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 126.00 633.00 Tm (Python, SQL, PySpark, Unix Shell Scripting) Tj ET
 0.08 0.08 0.11 rg
-BT /F2 8.20 Tf 1 0 0 1 42.00 635.50 Tm (GenAI / LLM:) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 42.00 620.20 Tm (Data Engineering:) Tj ET
 0.18 0.18 0.22 rg
-BT /F1 8.20 Tf 1 0 0 1 126.00 635.50 Tm (RAG, Hybrid Search \(BM25 + Vector\), Re-ranking, LangChain, AWS Bedrock, FAISS, OpenSearch) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 126.00 620.20 Tm (ETL/ELT, Data Modeling, Snowflake, Databricks, Delta Lake, dbt, Dagster, Azure Data Factory) Tj ET
 0.08 0.08 0.11 rg
-BT /F2 8.20 Tf 1 0 0 1 42.00 623.20 Tm (Data Engineering:) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 42.00 607.40 Tm (Cloud & DevOps:) Tj ET
 0.18 0.18 0.22 rg
-BT /F1 8.20 Tf 1 0 0 1 126.00 623.20 Tm (ETL/ELT, Medallion Architecture, SCD Type 1/2, Data Modeling, Snowflake, Databricks, Delta Lake, Azure Data Factory) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 126.00 607.40 Tm (AWS \(S3, Lambda, API Gateway, ECS, CloudWatch, SNS, Secrets Manager\), Azure \(Blob Storage, Key Vault\), GitHub) Tj ET
+0.18 0.18 0.22 rg
+BT /F1 8.20 Tf 1 0 0 1 126.00 596.80 Tm (Actions CI/CD) Tj ET
 0.08 0.08 0.11 rg
-BT /F2 8.20 Tf 1 0 0 1 42.00 610.90 Tm (Cloud & DevOps:) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 42.00 584.00 Tm (APIs & Databases:) Tj ET
 0.18 0.18 0.22 rg
-BT /F1 8.20 Tf 1 0 0 1 126.00 610.90 Tm (AWS \(S3, Lambda, API Gateway, ECS, CloudWatch, SNS, Secrets Manager\), Azure, GitHub Actions CI/CD) Tj ET
-0.08 0.08 0.11 rg
-BT /F2 8.20 Tf 1 0 0 1 42.00 598.60 Tm (APIs & Databases:) Tj ET
-0.18 0.18 0.22 rg
-BT /F1 8.20 Tf 1 0 0 1 126.00 598.60 Tm (FastAPI, REST APIs, PostgreSQL, MySQL) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 126.00 584.00 Tm (FastAPI, REST APIs, BigQuery, PostgreSQL, MySQL) Tj ET
 0.07 0.09 0.14 rg
-BT /F2 9.50 Tf 1 0 0 1 42.00 580.30 Tm (EXPERIENCE) Tj ET
-0.18 0.24 0.34 RG 0.85 w 42.00 576.80 m 570.00 576.80 l S
+BT /F2 9.50 Tf 1 0 0 1 42.00 562.20 Tm (EXPERIENCE) Tj ET
+0.18 0.24 0.34 RG 0.85 w 42.00 558.70 m 570.00 558.70 l S
 0.05 0.05 0.07 rg
-BT /F2 9.60 Tf 1 0 0 1 42.00 564.80 Tm (AI Data Engineer) Tj ET
+BT /F2 9.60 Tf 1 0 0 1 42.00 546.20 Tm (Data Engineer) Tj ET
 0.2 0.22 0.28 rg
-BT /F2 8.60 Tf 1 0 0 1 493.24 564.80 Tm (Nov 2024 - Present) Tj ET
+BT /F2 8.60 Tf 1 0 0 1 493.24 546.20 Tm (Nov 2024 - Present) Tj ET
 0.16 0.28 0.45 rg
-BT /F1 8.70 Tf 1 0 0 1 42.00 553.80 Tm (Infosys) Tj ET
+BT /F1 8.70 Tf 1 0 0 1 42.00 535.00 Tm (Infosys) Tj ET
 0.35 0.35 0.4 rg
-BT /F1 8.30 Tf 1 0 0 1 525.71 553.80 Tm (Noida, India) Tj ET
+BT /F1 8.30 Tf 1 0 0 1 525.71 535.00 Tm (Noida, India) Tj ET
 0.12 0.14 0.18 rg
-BT /F2 8.60 Tf 1 0 0 1 42.00 541.30 Tm (Enterprise RAG Platform \(LangChain, AWS Bedrock, FAISS, OpenSearch\)) Tj ET
+BT /F2 8.65 Tf 1 0 0 1 42.00 522.00 Tm (BigQuery to Snowflake Migration \(Dagster, Python, dbt, Azure\)) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 530.30 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 510.80 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 530.30 Tm (Engineered an enterprise RAG system over 100,000 documents \(~50 GB\) of PDF, DOCX, and text, using hybrid retrieval \(BM25 + vector) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 510.80 Tm (Migrated 25+ tables from BigQuery to Snowflake with Dagster and YAML-driven ingestion, applying null checks, timestamp standardization,) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 519.70 Tm (embeddings\) with OpenSearch and FAISS.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 500.10 Tm (and deduplication through staging tables.) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 507.30 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 487.40 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 507.30 Tm (Raised Precision@5 by 40% over the baseline on a fixed 500-question evaluation set by adding LangChain re-ranking and contextual filtering,) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 487.40 Tm (Delivered 18+ scheduled pipelines from APIs, PostgreSQL, and Azure Blob Storage, moving 20M+ rows and eliminating ~2 hours of manual) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 496.70 Tm (narrowing the top-50 retrieved candidates to the 5 passed to the LLM.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 476.70 Tm (runs per cycle.) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 484.30 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 464.00 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 484.30 Tm (Developed FastAPI REST services on AWS Bedrock with query rewriting and multi-hop retrieval, serving ~5,000 queries/day to 20-30) Tj ET
-0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 473.70 Tm (concurrent users at 2-4 s end-to-end latency.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 464.00 Tm (Developed 10+ incremental dbt models \(facts, dimensions, views\) for campaign, user identity, loyalty, SEO, and propensity data.) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 461.30 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 451.30 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 461.30 Tm (Deployed serverless inference on AWS Lambda and API Gateway, using Secrets Manager and Parameter Store for configuration and prompt) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 451.30 Tm (Resolved intermittent Dagster job timeouts by building a centralized, unit-tested Azure credential helper with configurable timeouts, replacing) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 450.70 Tm (management and CloudWatch for monitoring.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 440.60 Tm (duplicated logic across shared handlers.) Tj ET
 0.12 0.14 0.18 rg
-BT /F2 8.60 Tf 1 0 0 1 42.00 434.80 Tm (Data Archival Platform \(Python, FastAPI, AWS\)) Tj ET
+BT /F2 8.65 Tf 1 0 0 1 42.00 422.90 Tm (Data Archival Platform \(Python, FastAPI, AWS\)) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 423.80 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 411.70 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 423.80 Tm (Designed a metadata-driven archival and purge framework in Python \(boto3, SQL connector\) where metadata tables define the objects to) Tj ET
-0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 413.20 Tm (archive, so new objects onboard through configuration instead of new code.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 411.70 Tm (Designed a metadata-driven archival and purge framework that onboards new database objects through configuration instead of new code.) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 400.80 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 399.00 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 400.80 Tm (Archived and purged 7+ TB of historical PostgreSQL data to Amazon S3, freeing up source storage, with rollback handling on failure to keep) Tj ET
-0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 390.20 Tm (source and archive consistent.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 399.00 Tm (Archived and purged 7+ TB of PostgreSQL data to Amazon S3, with rollback on failure to keep source and archive consistent.) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 377.80 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 386.30 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 377.80 Tm (Cut batch processing time by 65% \(45 hrs to 15 hrs\) through multi-threaded execution and retry logic; deployed on AWS ECS with GitHub) Tj ET
-0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 367.20 Tm (Actions CI/CD.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 386.30 Tm (Cut batch processing time by 65% \(45 to 15 hours\) through multithreading and retry logic; deployed on AWS ECS with GitHub Actions CI/CD.) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 354.80 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 373.60 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 354.80 Tm (Automated archival of 110+ database objects via CAWA \(enterprise job scheduler\) and AutoSys scheduling and shell scripts, with FastAPI) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 373.60 Tm (Automated archival of 110+ database objects by building FastAPI endpoints and calling them from Unix shell scripts, scheduled through) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 344.20 Tm (endpoints, SNS failure alerts, and CloudWatch for monitoring and audit trails.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 362.90 Tm (CAWA and AutoSys, with SNS alerts and CloudWatch monitoring.) Tj ET
 0.12 0.14 0.18 rg
-BT /F2 8.60 Tf 1 0 0 1 42.00 328.30 Tm (Enterprise Data Platform \(Snowflake, ETL/ELT\)) Tj ET
+BT /F2 8.65 Tf 1 0 0 1 42.00 345.20 Tm (Enterprise Data Platform \(Snowflake, ELT\)) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 317.30 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 334.00 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 317.30 Tm (Delivered 200+ Snowflake ELT pipelines that load data from Amazon S3 via Snowpipe, feeding enterprise business reporting.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 334.00 Tm (Delivered 200+ Snowflake ELT pipelines using Snowpipe and Medallion Architecture to produce reporting-ready datasets.) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 304.90 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 321.30 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 304.90 Tm (Promoted data through a Medallion Architecture \(Bronze/Silver/Gold\) using SQL-based transformations to produce reporting-ready datasets.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 321.30 Tm (Ingested 25 TB of enterprise data from Amazon S3, Oracle, and Fivetran-managed sources.) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 292.50 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 308.60 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 292.50 Tm (Ingested 25 TB of enterprise data into Snowflake from Amazon S3, Oracle, and Fivetran-managed sources.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 308.60 Tm (Implemented SCD Type 1 and Type 2 logic in SQL to maintain current and historical records.) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 280.10 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 295.90 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 280.10 Tm (Implemented SCD Type 1 and Type 2 logic in SQL within pipeline transformations to maintain current and historical records.) Tj ET
-0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 267.70 Tm (-) Tj ET
-0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 267.70 Tm (Orchestrated all pipelines through CAWA, which invokes the team's shared framework with pipeline-specific parameters, across multiple daily) Tj ET
-0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 257.10 Tm (schedules \(12 AM, 6 AM, 4 PM\), eliminating 6+ hours of manual execution.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 295.90 Tm (Orchestrated pipelines through CAWA across multiple daily schedules, eliminating 6+ hours of manual execution.) Tj ET
 0.05 0.05 0.07 rg
-BT /F2 9.60 Tf 1 0 0 1 42.00 238.70 Tm (Data Engineer) Tj ET
+BT /F2 9.60 Tf 1 0 0 1 42.00 275.20 Tm (Data Engineer) Tj ET
 0.2 0.22 0.28 rg
-BT /F2 8.60 Tf 1 0 0 1 489.25 238.70 Tm (Jun 2024 - Oct 2024) Tj ET
+BT /F2 8.60 Tf 1 0 0 1 489.25 275.20 Tm (Jun 2024 - Oct 2024) Tj ET
 0.16 0.28 0.45 rg
-BT /F1 8.70 Tf 1 0 0 1 42.00 227.70 Tm (IBM) Tj ET
+BT /F1 8.70 Tf 1 0 0 1 42.00 264.00 Tm (IBM) Tj ET
 0.35 0.35 0.4 rg
-BT /F1 8.30 Tf 1 0 0 1 509.56 227.70 Tm (Bangalore, India) Tj ET
+BT /F1 8.30 Tf 1 0 0 1 509.56 264.00 Tm (Bangalore, India) Tj ET
 0.12 0.14 0.18 rg
-BT /F2 8.60 Tf 1 0 0 1 42.00 215.20 Tm (Cloud Analytics Pipeline \(Azure, Databricks, PySpark\)) Tj ET
+BT /F2 8.65 Tf 1 0 0 1 42.00 251.00 Tm (Cloud Analytics Pipeline \(Azure, Databricks, PySpark\)) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 204.20 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 239.80 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 204.20 Tm (Built ETL/ELT pipelines with Azure Data Factory and Databricks \(PySpark\), processing 5 TB of data plus ~7 GB of daily incremental loads.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 239.80 Tm (Engineered ETL/ELT pipelines using Azure Data Factory and Databricks \(PySpark\), processing 5 TB of data and ~7 GB in daily incremental) Tj ET
+0.14 0.14 0.17 rg
+BT /F1 8.20 Tf 1 0 0 1 52.00 229.10 Tm (loads.) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 191.80 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 216.40 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 191.80 Tm (Established a unified Medallion Architecture \(Bronze/Silver/Gold\) framework with data quality validation and governance across analytical) Tj ET
-0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 181.20 Tm (layers.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 216.40 Tm (Implemented a Medallion Architecture \(Bronze/Silver/Gold\) with data quality validation and governance across analytical layers.) Tj ET
 0.25 0.3 0.38 rg
-BT /F2 8.15 Tf 1 0 0 1 44.00 168.80 Tm (-) Tj ET
+BT /F2 8.20 Tf 1 0 0 1 44.00 203.70 Tm (-) Tj ET
 0.14 0.14 0.17 rg
-BT /F1 8.15 Tf 1 0 0 1 52.00 168.80 Tm (Optimized complex SQL queries and partition-join strategies, improving query performance by 40% and reducing downstream reporting latency.) Tj ET
+BT /F1 8.20 Tf 1 0 0 1 52.00 203.70 Tm (Improved query performance by 40% by optimizing complex SQL and partition-join strategies, reducing downstream reporting latency.) Tj ET
 0.07 0.09 0.14 rg
-BT /F2 9.50 Tf 1 0 0 1 42.00 148.40 Tm (CERTIFICATIONS) Tj ET
-0.18 0.24 0.34 RG 0.85 w 42.00 144.90 m 570.00 144.90 l S
+BT /F2 9.50 Tf 1 0 0 1 42.00 181.00 Tm (CERTIFICATIONS) Tj ET
+0.18 0.24 0.34 RG 0.85 w 42.00 177.50 m 570.00 177.50 l S
 0.08 0.08 0.11 rg
-BT /F2 8.60 Tf 1 0 0 1 42.00 132.90 Tm (Databricks Certified Data Engineer Associate) Tj ET
+BT /F2 8.60 Tf 1 0 0 1 42.00 165.00 Tm (Databricks Certified Data Engineer Associate) Tj ET
 0.08 0.35 0.62 rg
-BT /F1 8.10 Tf 1 0 0 1 515.98 132.90 Tm (Credential Link) Tj ET
-0.08 0.35 0.62 RG 0.45 w 515.98 131.70 m 570.00 131.70 l S
+BT /F1 8.10 Tf 1 0 0 1 515.98 165.00 Tm (Credential Link) Tj ET
+0.08 0.35 0.62 RG 0.45 w 515.98 163.80 m 570.00 163.80 l S
 0.08 0.08 0.11 rg
-BT /F2 8.60 Tf 1 0 0 1 42.00 119.90 Tm (Databricks Certified Data Analyst Associate) Tj ET
+BT /F2 8.60 Tf 1 0 0 1 42.00 151.50 Tm (Databricks Certified Data Analyst Associate) Tj ET
 0.08 0.35 0.62 rg
-BT /F1 8.10 Tf 1 0 0 1 515.98 119.90 Tm (Credential Link) Tj ET
-0.08 0.35 0.62 RG 0.45 w 515.98 118.70 m 570.00 118.70 l S
+BT /F1 8.10 Tf 1 0 0 1 515.98 151.50 Tm (Credential Link) Tj ET
+0.08 0.35 0.62 RG 0.45 w 515.98 150.30 m 570.00 150.30 l S
 0.07 0.09 0.14 rg
-BT /F2 9.50 Tf 1 0 0 1 42.00 101.90 Tm (EDUCATION) Tj ET
-0.18 0.24 0.34 RG 0.85 w 42.00 98.40 m 570.00 98.40 l S
+BT /F2 9.50 Tf 1 0 0 1 42.00 131.00 Tm (EDUCATION) Tj ET
+0.18 0.24 0.34 RG 0.85 w 42.00 127.50 m 570.00 127.50 l S
 0.05 0.05 0.07 rg
-BT /F2 9.30 Tf 1 0 0 1 42.00 86.40 Tm (KIET Group of Institutions, AKTU) Tj ET
+BT /F2 9.30 Tf 1 0 0 1 42.00 115.00 Tm (KIET Group of Institutions, AKTU) Tj ET
 0.2 0.22 0.28 rg
-BT /F2 8.50 Tf 1 0 0 1 523.01 86.40 Tm (2019 - 2023) Tj ET
+BT /F2 8.50 Tf 1 0 0 1 523.01 115.00 Tm (2019 - 2023) Tj ET
 0.2 0.2 0.24 rg
-BT /F1 8.50 Tf 1 0 0 1 42.00 74.90 Tm (Bachelor of Technology in Information Technology) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 42.00 103.50 Tm (Bachelor of Technology in Information Technology) Tj ET
 0.2 0.28 0.4 rg
-BT /F2 8.30 Tf 1 0 0 1 512.14 74.90 Tm (CGPA: 7.73/10) Tj ET
+BT /F2 8.30 Tf 1 0 0 1 512.14 103.50 Tm (CGPA: 7.73/10) Tj ET
 endstream
 endobj
 xref
@@ -242,5 +228,5 @@ xref
 trailer
 << /Size 13 /Root 1 0 R >>
 startxref
-12128
+11135
 %%EOF

@@ -43,8 +43,8 @@ export function ExperienceTimeline() {
             </h2>
           </div>
           <p className="max-w-md text-sm leading-relaxed text-zinc-400">
-            From foundational computer science to delivering enterprise RAG and
-            multi-terabyte cloud data pipelines at IBM and Infosys.
+            From foundational computer science to delivering cloud migrations and
+            multi-terabyte data pipelines at IBM and Infosys.
           </p>
         </motion.div>
 
@@ -226,8 +226,8 @@ export function ExperienceTimeline() {
                     <span className="font-semibold text-white">5 TB</span>
                   </div>
                   <div className="flex items-center justify-between">
-                    <span className="text-zinc-400">RAG Corpus</span>
-                    <span className="font-semibold text-sky-300">100K Docs</span>
+                    <span className="text-zinc-400">Dagster Migration</span>
+                    <span className="font-semibold text-sky-300">20M+ Rows</span>
                   </div>
                 </div>
               </div>

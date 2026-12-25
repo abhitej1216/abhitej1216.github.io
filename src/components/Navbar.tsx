@@ -58,7 +58,7 @@ export function Navbar() {
           </span>
           <span className="hidden sm:inline">{PROFILE.firstName}</span>
           <span className="hidden font-mono text-[11px] font-normal text-zinc-500 md:inline">
-            / ai-data
+            / data-eng
           </span>
         </a>
 

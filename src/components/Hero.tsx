@@ -74,15 +74,15 @@ export function Hero() {
             {PROFILE.name}
           </p>
           <h1 className="max-w-4xl text-4xl leading-[1.05] font-extrabold tracking-tight text-white sm:text-6xl lg:text-[4.25rem]">
-            <span className="text-gradient">Engineering production </span>
-            <span className="text-gradient-cyan">RAG systems</span>
-            <span className="text-gradient"> &amp; scalable data platforms.</span>
+            <span className="text-gradient">Building scalable </span>
+            <span className="text-gradient-cyan">ELT pipelines</span>
+            <span className="text-gradient"> &amp; cloud data platforms.</span>
           </h1>
         </motion.div>
 
         {/* Compact specialty bar */}
         <motion.div variants={item} className="mt-5 flex flex-wrap items-center gap-2">
-          {['RAG & Hybrid Search', 'Snowflake', 'Databricks', 'AWS Bedrock', 'PySpark'].map(
+          {['Snowflake', 'Databricks', 'dbt', 'Dagster', 'Python & SQL', 'AWS & Azure'].map(
             (tag) => (
               <span
                 key={tag}
